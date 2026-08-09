@@ -1,0 +1,27 @@
+# Database lokal (hasil testing, jangan ikut ter-commit)
+pixelforge.db
+*.db
+*.db-journal
+
+# Binary hasil build (kalau kamu pernah jalankan `go build` tanpa -o output)
+backend
+backend.exe
+*.exe
+*.exe~
+
+# File dari go test -cover
+*.test
+*.out
+
+# Dependency vendor (kalau tidak pakai vendoring, biasanya tidak dipakai kalau sudah pakai go.mod)
+vendor/
+
+# File environment/config sensitif (kalau nanti kamu tambah .env untuk config)
+.env
+.env.local
+
+# File OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
